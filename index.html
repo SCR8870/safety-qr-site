@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>안전 교육 시스템</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📢 안전 교육 시스템</h1>
+  <p>QR코드로 접속한 교육 페이지입니다</p>
+</header>
+
+<nav>
+  <button onclick="showSection('case')">사고사례</button>
+  <button onclick="showSection('video')">교육영상</button>
+  <button onclick="showSection('tbm')">TBM 자료</button>
+</nav>
+
+<main>
+
+  <!-- 사고사례 -->
+  <section id="case" class="content">
+    <h2>🚧 사고 사례</h2>
+    <div class="card">
+      <h3>지게차 충돌 사고</h3>
+      <p>작업 중 시야 확보 미흡으로 인한 충돌 사고 발생</p>
+      <img src="assets/images/forklift.jpg" alt="사고 이미지">
+    </div>
+  </section>
+
+  <!-- 교육 영상 -->
+  <section id="video" class="content" style="display:none;">
+    <h2>🎥 교육 영상</h2>
+    <div class="video-container">
+      <iframe 
+        src="https://www.youtube.com/embed/VIDEO_ID" 
+        frameborder="0" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <!-- TBM -->
+  <section id="tbm" class="content" style="display:none;">
+    <h2>📄 TBM 자료</h2>
+    <ul>
+      <li><a href="assets/pdf/tbm1.pdf" target="_blank">TBM 자료 1</a></li>
+      <li><a href="assets/pdf/tbm2.pdf" target="_blank">TBM 자료 2</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
